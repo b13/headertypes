@@ -90,9 +90,9 @@ The same principle applies to the subheader via `{data.tx_headertypes_subheadert
 ## Credits
 
 Header Types was created by David Steeb and is maintained by
-[b13 GmbH](https://b13.com/?utm_source=headertypes&utm_medium=readme), Stuttgart, Germany.
+[b13 GmbH](https://b13.com/?utm_source=readme&utm_medium=referral&utm_campaign=headertypes), Stuttgart, Germany.
 
-[Find more TYPO3 extensions we have developed](https://b13.com/typo3-extensions?utm_source=headertypes&utm_medium=readme)
+[Find more TYPO3 extensions we have developed](https://b13.com/typo3-extensions?utm_source=readme&utm_medium=referral&utm_campaign=headertypes)
 that help us deliver value in client projects. As part of our work, we focus on
 testing and best practices to ensure long-term performance, reliability, and
 results in all our code.
