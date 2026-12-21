@@ -38,6 +38,10 @@ call_user_func(static function () {
                         'value' => 6,
                     ],
                     [
+                        'label' => 'LLL:EXT:headertypes/Resources/Private/Language/locallang.xlf:type.I.header',
+                        'value' => 9,
+                    ],
+                    [
                         'label' => 'LLL:EXT:headertypes/Resources/Private/Language/locallang.xlf:type.I.p',
                         'value' => 7,
                     ],
