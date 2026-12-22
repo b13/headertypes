@@ -4,7 +4,8 @@
 
 ## Features
 
-- Adds a dedicated **Header Type** field to content elements to control the semantic HTML tag (`<h1>`–`<h6>`) of a header
+- Adds a dedicated **Header Type** field to content elements to control the semantic HTML tag (`<h1>`–`<h6>`, `<header>`, `<p>`, or
+  `<span>`) of a header
 - Adds a matching **Subheader Type** field for the subheader
 - Decouples the *semantics* of a heading from its *visual appearance*
 - Renames the TYPO3 Core "Header Layout" field to the clearer label **Layout** so editors understand it only affects styling
@@ -51,7 +52,7 @@ Both fields are added to the Core `header` and `headers` palettes, so they appea
 in the backend for every content element that uses those palettes. The value `0` ("Default") means "do not override" —
 your template should fall back to its normal header rendering in that case.
 
-`header` (value `9`) was added later. It is listed before `p` and `span` in the select field, but keeps its own
+`header` (value `9`) is available since version 1.4.0. It is listed before `p` and `span` in the select field, but keeps its own
 value, so existing records are not affected.
 
 The extension does **not** render anything in the frontend on its own. Rendering the chosen tag is the job of your
