@@ -42,14 +42,17 @@ Extension Manager of your TYPO3 installation.
 
 The extension adds two select fields to the `tt_content` table:
 
-| Field                          | Purpose                       | Values                                                                 |
-|--------------------------------|-------------------------------|------------------------------------------------------------------------|
-| `tx_headertypes_headertype`    | Semantic tag of the header    | `0` = Default, `1`–`6` = `h1`–`h6`, `7` = `p`, `8` = `span`            |
-| `tx_headertypes_subheadertype` | Semantic tag of the subheader | `0` = Default, `1`–`6` = `h1`–`h6`, `7` = `p`, `8` = `span`            |
+| Field                          | Purpose                       | Values                                                                      |
+|--------------------------------|-------------------------------|-----------------------------------------------------------------------------|
+| `tx_headertypes_headertype`    | Semantic tag of the header    | `0` = Default, `1`–`6` = `h1`–`h6`, `9` = `header`, `7` = `p`, `8` = `span` |
+| `tx_headertypes_subheadertype` | Semantic tag of the subheader | `0` = Default, `1`–`6` = `h1`–`h6`, `7` = `p`, `8` = `span`                 |
 
 Both fields are added to the Core `header` and `headers` palettes, so they appear directly next to the header input
 in the backend for every content element that uses those palettes. The value `0` ("Default") means "do not override" —
 your template should fall back to its normal header rendering in that case.
+
+`header` (value `9`) was added later. It is listed before `p` and `span` in the select field, but keeps its own
+value, so existing records are not affected.
 
 The extension does **not** render anything in the frontend on its own. Rendering the chosen tag is the job of your
 site package or theme, which keeps the extension unopinionated and compatible across TYPO3 versions.
@@ -70,6 +73,7 @@ To make the new fields take effect, override the header partial in your site pac
         <f:case value="4"><h4 class="header-layout-{data.header_layout}">{data.header}</h4></f:case>
         <f:case value="5"><h5 class="header-layout-{data.header_layout}">{data.header}</h5></f:case>
         <f:case value="6"><h6 class="header-layout-{data.header_layout}">{data.header}</h6></f:case>
+        <f:case value="9"><header class="header-layout-{data.header_layout}">{data.header}</header></f:case>
         <f:case value="7"><p class="header-layout-{data.header_layout}">{data.header}</p></f:case>
         <f:case value="8"><span class="header-layout-{data.header_layout}">{data.header}</span></f:case>
         <f:defaultCase>

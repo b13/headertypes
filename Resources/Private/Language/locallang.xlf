@@ -32,6 +32,9 @@
 			<trans-unit id="type.I.h6" resname="type.I.h6">
 				<source>H6</source>
 			</trans-unit>
+			<trans-unit id="type.I.header" resname="type.I.header">
+				<source>Header</source>
+			</trans-unit>
 			<trans-unit id="type.I.p" resname="type.I.p">
 				<source>P</source>
 			</trans-unit>
