@@ -15,7 +15,7 @@
   "support": {
     "issues": "https://github.com/b13/headertypes/issues",
     "source": "https://github.com/b13/headertypes",
-    "docs": "https://github.com/b13/headertypes#readme"
+    "docs": "https://b13.com/typo3-extensions/header-types?utm_source=packagist&utm_medium=referral&utm_campaign=headertypes"
   },
   "require": {
     "php": "^8.1",
